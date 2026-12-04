@@ -119,6 +119,16 @@
     .vlist-item { gap:18px; }
     .vlist-item .num { font-size:34px; min-width:56px; }
   }
+
+  /* Blog list */
+  .blog-list { display:grid; gap:0; }
+  .blog-item { display:block; padding:28px 0; border-top:1px solid var(--line); color:var(--ink); }
+  .blog-item:last-child { border-bottom:1px solid var(--line); }
+  .blog-item:hover { text-decoration:none; }
+  .blog-item:hover h3 { color:var(--blue); }
+  .blog-item .date { color:var(--muted); font-size:14px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; }
+  .blog-item h3 { font-size:24px; margin:6px 0; }
+  .blog-item p { color:var(--muted); font-size:16px; max-width:640px; }
 </style>
 </head>
 <body>
@@ -131,6 +141,7 @@
       <a href="#how">How it works</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
+      <a href="/blog/">Blog</a>
     </nav>
     <a class="btn small" href="https://usesourcefix.com/sourcefix-v0.2.16.zip">Get SourceFix</a>
   </div>
@@ -320,7 +331,7 @@
           <a class="btn btn-ghost" href="https://usesourcefix.com/sourcefix-v0.2.16.zip">Get Agency</a>
         </div>
       </div>
-      <p style="margin-top:20px; color:#6b7280;">Every button downloads the same plugin (version 0.2.14). It installs as Free; upgrade to Solo, Studio, or Agency from the plugin's Settings page. Every feature works on every plan: approval queue, auto-apply, terminology memory, audit log, agency dashboard and client reports. Paid plans differ only in the AI-authoring allowance: Free is capped at 50 fixes a month, paid plans are unlimited. Also available on <a href="https://wordpress.org/plugins/sourcefix/">WordPress.org</a>: install from Plugins &gt; Add New by searching for &ldquo;SourceFix&rdquo;.</p>
+      <p style="margin-top:20px; color:#6b7280;">Every button downloads the same plugin (version 0.2.16). It installs as Free; upgrade to Solo, Studio, or Agency from the plugin's Settings page. Every feature works on every plan: approval queue, auto-apply, terminology memory, audit log, agency dashboard and client reports. Paid plans differ only in the AI-authoring allowance: Free is capped at 50 fixes a month, paid plans are unlimited. Also available on <a href="https://wordpress.org/plugins/sourcefix/">WordPress.org</a>: install from Plugins &gt; Add New by searching for &ldquo;SourceFix&rdquo;.</p>
     </div>
   </section>
 
@@ -348,6 +359,26 @@
       </div>
     </div>
   </section>
+
+  <section id="blog">
+    <div class="wrap">
+      <div class="kicker">Blog</div>
+      <h2>Notes on fixing accessibility.</h2>
+      <div class="blog-list" style="margin-top:36px;">
+        <a class="blog-item" href="/blog/your-accessibility-statement-should-have-a-date-on-it.html">
+          <span class="date">4 December 2026</span>
+          <h3>Your Accessibility Statement Should Have a Date On It</h3>
+          <p>Most WordPress accessibility statements are undated boilerplate. A dated log of actual fixes is the only kind that means anything.</p>
+        </a>
+        <a class="blog-item" href="/blog/ai-proposes-you-approve.html">
+          <span class="date">4 December 2026</span>
+          <h3>AI Proposes. You Approve. Nothing Changes Without You.</h3>
+          <p>How SourceFix works at publish time: the AI drafts the fix, you approve it, and the record keeps itself.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="site">
