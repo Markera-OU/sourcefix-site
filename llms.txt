@@ -1,0 +1,20 @@
+# SourceFix
+
+> SourceFix is a WordPress plugin that scans new and updated posts for images missing alt text, generic link text, and heading problems. It drafts fixes with AI and holds them in an approval queue, so nothing changes on a site until a person approves it.
+
+## Product
+- [Home](https://usesourcefix.com/): what it fixes, how it works, pricing, download
+- [WordPress.org listing](https://wordpress.org/plugins/sourcefix/): install from Plugins > Add New by searching for "SourceFix"
+- [Privacy policy](https://usesourcefix.com/privacy-policy.html): what SourceFix sends to its AI authoring service, what the service stores, and what stays on your own WordPress site
+
+## Pricing
+- Free: every feature, AI-authored fixes capped at 50 a month
+- Solo $79/year, Studio $149/year, Agency $299/year: every feature, unlimited AI-authored fixes
+- Every download is the same plugin; it installs as Free and upgrades from the plugin's Settings page
+
+## Blog
+- [Blog](https://usesourcefix.com/blog/): notes on fixing WordPress accessibility, and how SourceFix works
+- [Accessibility Checker vs Accessibility Fixer](https://usesourcefix.com/blog/accessibility-checker-vs-accessibility-fixer.html)
+- [How to Write Alt Text That Actually Helps](https://usesourcefix.com/blog/how-to-write-alt-text-that-actually-helps.html)
+- [AI Proposes. You Approve. Nothing Changes Without You.](https://usesourcefix.com/blog/ai-proposes-you-approve.html)
+- [Your Accessibility Statement Should Have a Date On It](https://usesourcefix.com/blog/your-accessibility-statement-should-have-a-date-on-it.html)
