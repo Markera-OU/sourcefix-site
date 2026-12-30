@@ -14,6 +14,8 @@
 
 ## Blog
 - [Blog](https://usesourcefix.com/blog/): notes on fixing WordPress accessibility, and how SourceFix works
+- [Can a Plugin Make Your WordPress Site WCAG Compliant?](https://usesourcefix.com/blog/can-a-plugin-make-your-wordpress-site-wcag-compliant.html)
+- [“Click Here” Is Not Link Text](https://usesourcefix.com/blog/click-here-is-not-link-text.html)
 - [Accessibility Checker vs Accessibility Fixer](https://usesourcefix.com/blog/accessibility-checker-vs-accessibility-fixer.html)
 - [How to Write Alt Text That Actually Helps](https://usesourcefix.com/blog/how-to-write-alt-text-that-actually-helps.html)
 - [AI Proposes. You Approve. Nothing Changes Without You.](https://usesourcefix.com/blog/ai-proposes-you-approve.html)
