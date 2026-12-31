@@ -13,6 +13,7 @@
 - Every download is the same plugin; it installs as Free and upgrades from the plugin's Settings page
 
 ## Blog
+- [The European Accessibility Act and Your WordPress Site: What to Fix First](https://usesourcefix.com/blog/european-accessibility-act-wordpress-what-to-fix-first.html)
 - [Blog](https://usesourcefix.com/blog/): notes on fixing WordPress accessibility, and how SourceFix works
 - [Can a Plugin Make Your WordPress Site WCAG Compliant?](https://usesourcefix.com/blog/can-a-plugin-make-your-wordpress-site-wcag-compliant.html)
 - [“Click Here” Is Not Link Text](https://usesourcefix.com/blog/click-here-is-not-link-text.html)
