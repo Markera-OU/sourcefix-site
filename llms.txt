@@ -13,6 +13,7 @@
 - Every download is the same plugin; it installs as Free and upgrades from the plugin's Settings page
 
 ## Blog
+- [Your WooCommerce Gallery Images Are Probably Saying Nothing](https://usesourcefix.com/blog/woocommerce-gallery-images-alt-text.html)
 - [EN 301 549 v4.1.1: Europe Is Moving to WCAG 2.2, and Your WordPress Site Should Too](https://usesourcefix.com/blog/en-301-549-v4-1-1-wcag-2-2-wordpress.html)
 - [The European Accessibility Act and Your WordPress Site: What to Fix First](https://usesourcefix.com/blog/european-accessibility-act-wordpress-what-to-fix-first.html)
 - [Blog](https://usesourcefix.com/blog/): notes on fixing WordPress accessibility, and how SourceFix works
